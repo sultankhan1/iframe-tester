@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply h-full overflow-hidden;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50;
+  }
+}
+
+@layer utilities {
+  .panel-bg {
+    @apply bg-white dark:bg-slate-900;
+  }
+
+  .panel-border {
+    @apply border-slate-200 dark:border-slate-800;
+  }
+
+  .iframe-loading-bar {
+    animation: iframe-loading 1.2s ease-in-out infinite;
+  }
+
+  @keyframes iframe-loading {
+    0% {
+      transform: translateX(-100%);
+    }
+    50% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
